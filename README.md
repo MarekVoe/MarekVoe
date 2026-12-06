@@ -1,4 +1,4 @@
-<h2 align="center">Hi 👋! My name is Marek and I'm a Computer Science student, from Czechia</h2>
+<h2 align="center">Marek | CS Student</h2>
 
 ###
 
